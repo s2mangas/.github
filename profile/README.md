@@ -15,14 +15,14 @@
 
 ## O que dá para fazer
 
-|     |     |
-| --- | --- |
-| 📖 **Ler e continuar de onde parou** | O capítulo e o progresso de cada mangá ficam salvos na sua conta |
-| 🔔 **Seguir séries** | Receba uma notificação quando sair capítulo novo |
-| 💖 **Montar coleções e listas** | Organize por gênero, por favoritos ou do seu jeito |
-| ✨ **Descobrir títulos novos** | Recomendações a partir do que você curte |
-| 🖼️ **Baixar wallpapers** | Artes de anime e mangá para celular e computador |
-| 🌎 **Usar no seu idioma** | Português, inglês, espanhol, francês, alemão, italiano e holandês |
+<table>
+  <tr><td>📖 <b>Ler e continuar de onde parou</b></td><td>O capítulo e o progresso de cada mangá ficam salvos na sua conta</td></tr>
+  <tr><td>🔔 <b>Seguir séries</b></td><td>Receba uma notificação quando sair capítulo novo</td></tr>
+  <tr><td>💖 <b>Montar coleções e listas</b></td><td>Organize por gênero, por favoritos ou do seu jeito</td></tr>
+  <tr><td>✨ <b>Descobrir títulos novos</b></td><td>Recomendações a partir do que você curte</td></tr>
+  <tr><td>🖼️ <b>Baixar wallpapers</b></td><td>Artes de anime e mangá para celular e computador</td></tr>
+  <tr><td>🌎 <b>Usar no seu idioma</b></td><td>Português, inglês, espanhol, francês, alemão, italiano e holandês</td></tr>
+</table>
 
 ## Instale como app
 
